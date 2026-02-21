@@ -1,7 +1,8 @@
 # Olá, eu sou o Luiz! 👋
 
-Acredito na entrega, valor e aprendizado de tecnologia por isso sou apaixonado por este universo.
+Bem vindo(a) ao meu perfil do Github, é um prazer ter você aqui! <br>
+Neste espaço compartilho meus projetos, o que tenho desenvolvido e colaborado, além de habilidades que tenho desenvolvido como Developer Web.
 
-- 🔥 Desenvolvedor web Backend
+- 🔥 Desenvolvedor Web Backend
 - 🛠  PHP, Laravel, MySQL & JavaScript.
 - 📫 Contato: luizfspinto@proton.me
